@@ -1,6 +1,6 @@
 # Graph Tensor Asymptotic Rank | Wen Jiang
 
-Research manuscripts on **exact asymptotic tensor rank** over the complex numbers, with papers, source files, and reproducibility materials.
+Research manuscripts on **asymptotic tensor rank of graph tensors**, with exact exponents, relaxation gaps, source files, and reproducibility materials.
 
 ## Which paper answers which cycle problem?
 
@@ -37,7 +37,8 @@ These are separate manuscripts. In the equal-weight paper a single dimension is 
 | The Exact Asymptotic Rank Exponent of Odd Complete Graph Tensors | Determines the binary odd complete graph exponent, `n^2/4` for odd `n >= 3`. | [PDF](Kn/Kn-asymptotic-rank.pdf) · [Verification](Kn/) |
 | Beyond the Maximum Cut for Graph Tensors | Determines the exponent for complete multipartite graphs and gives a strict separation from maximum cut for every odd cycle. | [PDF](beyond-maximum-cut/Beyond_the_Maximum_Cut_for_Graph_Tensors.pdf) · [Verification](beyond-maximum-cut/) |
 | Exact Asymptotic Rank Exponents of Wheel Graph Tensors | Determines the exponent for wheel graph tensors, with separate even- and odd-rim formulas. | [PDF](wheel/wheel-graph-tensors.pdf) · [Manuscript notes](wheel/) |
+| A Strict Ptolemy–Zhou Relaxation Gap for a Fixed Six-Vertex Graph Tensor | Gives a rationally certified strict gap of at least `3/500000` for a fixed weighted triangle and tetrahedron sharing one vertex, over every field. The exact exponent is not determined. | [PDF](nine-edge/strict-pz-gap-Wen-Jiang.pdf) · [Exact certificates (ZIP)](strict-pz-gap-certificates.zip) |
 
 ## Citation
 
-Cite each manuscript by its own title and PDF. See [references.bib](references.bib) for separate BibTeX entries for all six manuscripts and [CITATION.cff](CITATION.cff) for GitHub citation metadata.
+Cite each manuscript by its own title and PDF. See [references.bib](references.bib) for separate BibTeX entries for the manuscripts and [CITATION.cff](CITATION.cff) for GitHub citation metadata.
